@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+
+@theme {
+  --font-sans: "Lexend", ui-sans-serif, system-ui, sans-serif;
+  
+  /* You can still keep a specific utility if you want */
+  --font-lexend: "Lexend", serif;
+  /* This defines the 'ee' namespace for your colors */
+  --color-ee-blue: #1795d4;
+  --color-ee-text-white:#ffffff;
+  --color-ee-btn-hover:#22567c;
+;  --color-ee-charcoal: #2c3234;
+  --color-ee-black: #1a1a1a;
+}
